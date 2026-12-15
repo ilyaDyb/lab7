@@ -48,3 +48,4 @@ python -m pytest tests/ -v
 4. В Settings → Branches / Rules включите обязательную проверку статуса и выберите проверку `Regression test`.
 
 `Full tests` и публикация Docker-образа запускаются после push в `main`. Публикация выполняется только при успешном завершении `Full tests`.
+Empty
